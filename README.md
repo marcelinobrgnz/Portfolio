@@ -14,6 +14,10 @@ End-to-end portfolio: **MLOps serving**, **Spark/Airflow batch**, **enterprise R
 
 **GitHub:** [marcelinobrgnz/Portfolio](https://github.com/marcelinobrgnz/Portfolio) — all five projects live in this monorepo.
 
+## Canadian Prime Ministers — Wikipedia ETL
+
+- Designed and built a **Python ETL pipeline** for Wikipedia data, applied data wrangling techniques using **pandas**, populated a **MySQL** database and executed analytical **SQL** queries.
+
 ## Engineering metrics (measured)
 
 | Metric | P1 | P2 |
